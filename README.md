@@ -65,7 +65,7 @@ Verbindet den `ScanMatcher2D` zur Drift-Korrektur mit einem `RayCaster2D` und ei
 * Aktualisiert die geschätzte Roboter-Pose $(X, Y, \Theta)$ in der Welt.
 
 ### 5. `IHalDrive` / `HalMecanum` (Hardware-Abstraktion)
-Schnittstelle zur Radansteuerung. Rechnet die geglätteten 2D-Geschwindigkeiten ($v_x, v_y, \omega$) in die individuellen Raddrehschwindigkeiten der vier Mecanum-Räder um.
+Schnittstelle zur Radansteuerung. Rechnet die geglätteten 2D-Geschwindigkeiten ($v_x, v_y, \omega$) in die individuellen Raddrehgeschwindigkeiten der vier Mecanum-Räder um.
 
 ---
 
